@@ -1,0 +1,9 @@
+<div>
+    {% for product in products %}
+    <div>
+        <h2>{{ product.name }}</h2>
+        <p>$ {{ product.price }}</p>
+        <img src="{{ product.image }}">
+    </div>
+    {% endfor %}
+</div>
